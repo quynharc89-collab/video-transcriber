@@ -1,0 +1,17 @@
+# Google APIs
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+
+# OpenAI Whisper
+openai>=1.10.0
+
+# Anthropic Claude
+anthropic>=0.18.0
+
+# HTTP
+requests>=2.31.0
+
+# Env loading (local development)
+python-dotenv>=1.0.0
